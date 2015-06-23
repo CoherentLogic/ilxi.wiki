@@ -5,9 +5,12 @@ The instruction format appears as follows:
 
 ```
 PC +  0      7 8 9  C D F 10
-     +--------+-+----+---+--------+
-     |OPCODE  |T|MOD |DSP|OPERAND |
-     +--------+-+----+---+--------+
-     |BYTE 1  | BYTE 2   |BYTE 3  |
-     +--------+----------+--------+
+     +--------+-+----+---+--------+--------+-+----+---+--------+--------+
+     |OPCODE  |T|MOD |DSP|   DEST OPERAND  |T|MOD |DSP| SOURCE OPERAND  | 
+     +--------+-+----+---+--------+--------+-+----+---+--------+--------+
+               DEST AMOD                    SRC AMOD
+
+NOTE: Not all instructions will use every part of the above diagram. For example, a byte-sized operand will consume one byte instead of two, and some instructions may use zero or one operand.
 ```
+## Opcodes
+
