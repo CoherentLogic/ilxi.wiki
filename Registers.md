@@ -19,6 +19,21 @@ ES     |                 | Error Severity
        +--------+--------+
 FL     |--DSPplZ GLEICOTH| Flags
        +--------+--------+
+
+       D   Debug (if set, will break after each instruction)
+       S   Sign
+       P   Parity
+       pl  Privilege Level
+       Z   Zero
+       G   Greater Than
+       L   Less Than
+       E   Equality
+       I   Interrupt Enable
+       C   Carry
+       O   Overflow
+       T   Trace
+       H   Halt
+
    
         15              0
        +--------+--------+
